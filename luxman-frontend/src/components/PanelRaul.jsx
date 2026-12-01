@@ -18,7 +18,7 @@ import {
   Search,
 } from 'lucide-react';
 import DashboardEjecutivo from './DashboardEjecutivo';
-import FormularioCotizacion from './FormularioCotizacion';
+import FormularioCotizacion from './formularios/FormularioCotizacion/FormularioCotizacion';
 import ChatMemebretes from './ChatMemebretes';
 import VentasProyectos, { SECTORES_LUXMAN } from './VentasProyectos';
 import ActaEntregaLogistica from './ActaEntregaLogistica';
